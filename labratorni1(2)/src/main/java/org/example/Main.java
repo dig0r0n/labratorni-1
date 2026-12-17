@@ -22,6 +22,6 @@ public class Main {
             }
         }
         System.out.println("сумма всех четных элементов массива -" +" "+  sumEven );
-        System.out.println("количество всех четных элементов массива -" +" "+ countOdd);
+        System.out.println("количество всех нечетных элементов массива -" +" "+ countOdd);
     }
 }
